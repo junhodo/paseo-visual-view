@@ -12,6 +12,6 @@ The plugin adds about 700 tokens of instructions to every agent session on the h
 
 ## Where views run
 
-Each view runs in a sandboxed frame with scripts allowed and no access to Paseo, storage, or the network. Vega, Vega-Lite, vega-embed, Preact, htm, and Mermaid are bundled with the plugin, so nothing is downloaded. Views run in the desktop and web apps, and on iOS and Android with Paseo app 0.20 or later; older phone apps show the source. Agents also write the key numbers in plain text so the answer still reads on those apps.
+Each view runs in a sandboxed frame with scripts allowed and no access to Paseo, storage, or the network. The code in a `view` block is written by the agent and executed inside that frame, and so are Vega-Lite expressions. Vega, Vega-Lite, vega-embed, Preact, htm, and Mermaid are bundled with the plugin, so nothing is downloaded. Views run in the desktop and web apps, and on iOS and Android with Paseo app 0.20 or later; older phone apps show the source. Agents also write the key numbers in plain text so the answer still reads on those apps.
 
 Agents that write a `*.vl.json`, `*.view.js`, or `*.mmd` file get the same view in the file-write row, but Paseo folds a finished turn's tool rows, so answers in the message text are the main path.

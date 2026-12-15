@@ -1,0 +1,52 @@
+{
+  "name": "paseo-visual-view",
+  "version": "0.1.0",
+  "description": "Paseo plugin: agents answer with mermaid diagrams, Vega-Lite charts, and small Preact apps rendered live in the chat",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/junhodo/paseo-visual-view.git"
+  },
+  "homepage": "https://github.com/junhodo/paseo-visual-view#readme",
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "mermaid",
+    "vega-lite",
+    "visualization"
+  ],
+  "private": true,
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "index.client.tsx",
+    "index.server.ts",
+    "client/",
+    "server/",
+    "shared/",
+    "guide/",
+    "assets/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:vendor": "node scripts/build-vendor.mjs",
+    "test": "node --test test/*.test.ts",
+    "build:guide": "node scripts/build-guide.mjs",
+    "build": "node scripts/build-vendor.mjs && node scripts/build-guide.mjs",
+    "fetch:vendor": "node scripts/fetch-vendor.mjs"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.17.4",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^22.20.8",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}

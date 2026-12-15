@@ -1,0 +1,14 @@
+{
+  "id": "paseo-visual-view",
+  "name": "Visual View",
+  "description": "Agents answer with mermaid diagrams, Vega-Lite charts, and small Preact apps that render live in the chat.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/diagram.png",
+    "assets/vega-lite.png",
+    "assets/view-app.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.17.4"
+  }
+}

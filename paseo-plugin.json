@@ -4,9 +4,9 @@
   "description": "Agents answer with mermaid diagrams, Vega-Lite charts, and small Preact apps that render live in the chat.",
   "icon": "assets/icon.png",
   "media": [
+    "assets/simulator.png",
     "assets/diagram.png",
-    "assets/vega-lite.png",
-    "assets/view-app.png"
+    "assets/demo.mp4"
   ],
   "requirements": {
     "paseo": ">=0.17.4"

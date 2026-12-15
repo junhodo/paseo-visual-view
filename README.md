@@ -2,6 +2,11 @@
 
 Agents in [Paseo](https://paseo.sh) answer with diagrams and live views instead of walls of text.
 
+<p align="center">
+  <img src="assets/demo.gif" width="900" alt="Typing a question in Paseo, the agent answering with an architecture diagram and a latency simulator, then dragging its sliders until the database saturates">
+</p>
+<p align="center"><a href="assets/demo.mp4">Watch the full-quality video</a> · A real Paseo session with Claude Opus 5.5. The 2-minute generation wait is sped up 23x; typing and interaction play at 1.5–2x.</p>
+
 - ` ```mermaid ` blocks render as clean diagrams in Paseo's theme. Hover or tap a node to highlight its edges.
 - ` ```vega-lite ` blocks render as charts with hover tooltips, sliders, and dropdowns.
 - ` ```view ` blocks run a small Preact app: calculators, simulators, scenario switchers.

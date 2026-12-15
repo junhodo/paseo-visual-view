@@ -6,7 +6,7 @@
   "media": [
     "assets/simulator.png",
     "assets/diagram.png",
-    "assets/demo.mp4"
+    "https://cdn.jsdelivr.net/gh/junhodo/paseo-visual-view@823f37e3b44e7c94970483698e4d7286a42c5a70/assets/demo.mp4"
   ],
   "requirements": {
     "paseo": ">=0.17.4"
